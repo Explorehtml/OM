@@ -1,0 +1,19 @@
+
+{
+  "manifest_version": 3,
+  "name": "NEXAR AI Companion",
+  "version": "1.0",
+  "description": "A futuristic AI companion with universal knowledge and system integration.",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/svgs/solid/robot.svg"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.google.com/"
+  ]
+}

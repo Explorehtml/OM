@@ -1,0 +1,7 @@
+{
+  "name": "NEXAR AI Companion",
+  "description": "A refined, professional English-only AI friend and JARVIS-inspired HUD assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
